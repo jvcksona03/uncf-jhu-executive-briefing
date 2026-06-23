@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WENITE AI Precision Health Portfolio — Executive Briefing</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Elegant Luxury Serif & Clean Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        mono: ['Courier New', 'monospace'],
+                    },
+                    colors: {
+                        brand: {
+                            forest: '#0f291c',    // Deep Luxurious Forest Green
+                            forestlight: '#1b3f2b', // Lighter Forest Accent
+                            gold: '#C5A059',      // Rich Brushed Gold
+                            goldlight: '#DFCB9B', // Bright Highlight Gold
+                            offwhite: '#FDFCF7',  // Clean Alabaster Off-White
+                            sand: '#F7F5EE',      // Warm Soft Sand
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FDFCF7;
+            color: #0f291c;
+        }
+        .elegant-title {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        /* Custom delicate gold scrollbars */
+        .luxury-scroll::-webkit-scrollbar {
+            width: 4px;
+            height: 4px;
+        }
+        .luxury-scroll::-webkit-scrollbar-track {
+            background: #F7F5EE;
+        }
+        .luxury-scroll::-webkit-scrollbar-thumb {
+            background: #C5A059;
+            border-radius: 99px;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col luxury-scroll antialiased selection:bg-brand-gold/20 select-none">
+
+<div class="min-h-screen flex flex-col justify-between">
+    <!-- Sophisticated Minimalist Header -->
+    <header class="border-b border-brand-gold/20 bg-brand-offwhite px-6 md:px-12 py-6 sticky top-0 z-50 backdrop-blur-md bg-opacity-95">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+            <div class="space-y-1">
+                <div class="flex items-center gap-2">
+                    <span class="text-[9px] font-bold tracking-[0.3em] uppercase text-brand-gold">EXECUTIVE BRIEFING MINUTE</span>
+                    <span class="text-brand-forest/20 text-xs">|</span>
+                    <span class="text-brand-forest/60 text-[10px] font-semibold uppercase tracking-[0.1em] flex items-center gap-1">
+                        <span class="material-icons text-[12px] text-brand-gold">folder_shared</span> Reference: Great. Pull it all together.pdf
+                    </span>
+                </div>
+                <h1 class="text-3xl md:text-4xl font-light elegant-title text-brand-forest tracking-tight leading-none">
+                    The WENITE AI <span class="italic font-normal">Precision Health Briefing</span>
+                </h1>
+                <p class="text-xs text-brand-forest/70 font-serif italic">18-Project Healthcare & Infrastructure Portfolio Analysis</p>
+            </div>
+            
+            <div class="flex items-center gap-4 self-stretch md:self-auto justify-between border-t md:border-t-0 border-brand-gold/10 pt-3 md:pt-0">
+                <div class="text-right">
+                    <div class="text-[8px] uppercase tracking-widest text-brand-gold font-bold">PRECISION HEALTH COHORT</div>
+                    <div class="text-xl font-light elegant-title text-brand-forest">18 Solo Ventures — 22 Technologies</div>
+                </div>
+                <div class="h-8 w-px bg-brand-gold/25 hidden md:block"></div>
+                <div class="bg-brand-sand border border-brand-gold/25 px-4 py-1.5 rounded text-center">
+                    <div class="text-[8px] uppercase tracking-widest text-brand-gold font-bold">ADDRESSED TARGET MARKET</div>
+                    <div class="text-sm font-semibold text-brand-forest font-serif" id="global-protected-display">$500B by 2030</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Briefing Grid -->
+    <div class="flex-grow flex flex-col lg:flex-row max-w-7xl w-full mx-auto p-4 md:p-8 gap-8">
+        <!-- Minimal Left Sidebar Navigator -->
+        <aside class="w-full lg:w-80 shrink-0 space-y-4">
+            <div class="bg-white border border-brand-gold/20 rounded-xl p-4 space-y-3 shadow-sm">
+                <h2 class="text-[9px] font-bold uppercase tracking-[0.2em] text-brand-gold pb-2 border-b border-brand-gold/15 flex items-center justify-between">
+                    <span>Strategic Takeaways</span>
+                    <span class="text-brand-forest/40">10 PILLARS</span>
+                </h2>
+                
+                <nav class="space-y-1.5" id="nav-container">
+                    <!-- Dynamic tabs injected by JS -->
+                </nav>
+            </div>
+
+            <!-- Precision Cohort Statistics Card -->
+            <div class="bg-brand-sand/50 border border-brand-gold/20 p-5 rounded-xl space-y-3">
+                <div class="flex items-center gap-1.5 text-brand-gold">
+                    <span class="material-icons text-sm">donut_large</span>
+                    <span class="text-[9px] font-bold tracking-widest uppercase">Cohort Highlights</span>
+                </div>
+                <div class="space-y-2 text-xs font-serif italic text-brand-forest/80">
+                    <div class="flex justify-between border-b border-brand-gold/10 pb-1">
+                        <span>Explainable AI (XAI) Rate:</span>
+                        <strong class="font-sans font-semibold text-brand-gold text-[11px]">72%</strong>
+                    </div>
+                    <div class="flex justify-between border-b border-brand-gold/10 pb-1">
+                        <span>Federated Node Protocols:</span>
+                        <strong class="font-sans font-semibold text-brand-gold text-[11px]">56%</strong>
+                    </div>
+                    <div class="flex justify-between border-b border-brand-gold/10 pb-1">
+                        <span>Infrastructure-First Designs:</span>
+                        <strong class="font-sans font-semibold text-brand-gold text-[11px]">94%</strong>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Venture Scaling Funding:</span>
+                        <strong class="text-brand-gold font-sans font-semibold">$5M - $500M</strong>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Center Workspace Presentation -->
+        <main class="flex-grow min-w-0">
+            <div class="bg-white border border-brand-gold/20 rounded-2xl p-6 md:p-8 space-y-6">
+                <!-- Content Display Shell -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between pb-3 border-b border-brand-gold/10">
+                        <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-brand-gold" id="pane-tag">TAKEAWAY SECTOR</span>
+                        <span class="text-[10px] font-mono text-brand-500/40" id="pane-index">Metric 1 of 9</span>
+                    </div>
+
+                    <!-- Main Dynamic Header -->
+                    <h2 class="text-3xl font-light elegant-title text-brand-500 leading-tight" id="pane-title">
+                        Leadership Takeaway Header
+                    </h2>
+
+                    <!-- Descriptive Strategic Takeaway -->
+                    <div class="bg-brand-50/20 border border-brand-gold/15 p-5 rounded-xl">
+                        <h4 class="text-[9px] font-bold tracking-widest uppercase text-brand-gold mb-1">Executive Principle</h4>
+                        <p class="text-sm text-brand-500/80 leading-relaxed font-serif italic" id="pane-takeaway">
+                            Evaluating strategic leadership context...
+                        </p>
+                    </div>
+
+                    <!-- Quantified Strategic Implications Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+                        <!-- Left Block: Core Strategic Impact -->
+                        <div class="space-y-2 border-l-2 border-brand-gold/30 pl-4">
+                            <h4 class="text-xs font-semibold text-brand-500 uppercase tracking-wider">Quantified Evidence</h4>
+                            <p class="text-xs text-brand-500/70 leading-relaxed font-serif" id="pane-evidence">
+                                Quantifiable metrics...
+                            </p>
+                        </div>
+
+                        <!-- Right Block: Real-World Case Example -->
+                        <div class="space-y-2 border-l-2 border-brand-gold/30 pl-4">
+                            <h4 class="text-xs font-semibold text-brand-500 uppercase tracking-wider">Operational Implementation</h4>
+                            <p class="text-xs text-brand-500/70 leading-relaxed font-serif" id="pane-example">
+                                Real world module example case...
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Explicit Structural Action Panel -->
+                    <div class="border-t border-brand-gold/10 pt-4">
+                        <div class="bg-brand-50 border border-brand-gold/20 p-4 rounded-xl flex items-start gap-3">
+                            <span class="material-icons text-brand-gold mt-0.5">insights</span>
+                            <div>
+                                <h4 class="text-[10px] font-bold text-brand-gold uppercase tracking-wider">Strategic Recommendation</h4>
+                                <p class="text-xs text-brand-500/80 mt-1 font-serif leading-relaxed" id="pane-action">
+                                    Strategic advisory action directive...
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Dynamic Stop-out Recapture Calculator Component -->
+                <div class="bg-brand-50/40 border border-brand-gold/20 rounded-2xl p-6 space-y-4">
+                    <div class="border-b border-brand-gold/10 pb-2">
+                        <h3 class="text-base font-light elegant-title text-brand-500">
+                            The Retention-Revenue Nexus Interactive Calculator
+                        </h3>
+                        <p class="text-[10px] text-brand-500/50 mt-0.5">Model tuition recovery by preventing administrative stop-outs</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Slider Inputs -->
+                        <div class="space-y-3">
+                            <div class="space-y-1">
+                                <div class="flex justify-between text-[11px] font-medium text-brand-500">
+                                    <span>Enrolled Student Body</span>
+                                    <span class="text-brand-gold font-semibold font-mono" id="lbl-enroll">3,500</span>
+                                </div>
+                                <input type="range" id="val-enroll" min="500" max="10000" step="100" value="3500" oninput="runSimulate()" class="w-full accent-brand-gold h-1 bg-brand-sand rounded">
+                            </div>
+
+                            <div class="space-y-1">
+                                <div class="flex justify-between text-[11px] font-medium text-brand-500">
+                                    <span>Yearly Tuition / Fees</span>
+                                    <span class="text-brand-gold font-semibold font-mono" id="lbl-tuition">$14,000</span>
+                                </div>
+                                <input type="range" id="val-tuition" min="5000" max="30000" step="500" value="14000" oninput="runSimulate()" class="w-full accent-brand-gold h-1 bg-brand-sand rounded">
+                            </div>
+
+                            <div class="space-y-1">
+                                <div class="flex justify-between text-[11px] font-medium text-brand-500">
+                                    <span>Recapture Rate</span>
+                                    <span class="text-brand-gold font-semibold font-mono" id="lbl-recapture">12%</span>
+                                </div>
+                                <input type="range" id="val-recapture" min="5" max="50" step="1" value="12" oninput="runSimulate()" class="w-full accent-brand-gold h-1 bg-brand-sand rounded">
+                            </div>
+                        </div>
+
+                        <!-- Computations display -->
+                        <div class="bg-white border border-brand-gold/15 rounded-xl p-4 flex flex-col justify-between gap-2">
+                            <div class="space-y-1.5 text-xs font-serif italic text-brand-forest/80">
+                                <div class="flex justify-between border-b border-brand-gold/5 pb-1">
+                                    <span>Yearly Stop-out Risk Population:</span>
+                                    <strong class="font-sans font-semibold text-brand-forest" id="out-risk">1,166 students</strong>
+                                </div>
+                                <div class="flex justify-between border-b border-brand-gold/5 pb-1">
+                                    <span>Estimated Tuition Leakage:</span>
+                                    <strong class="font-sans font-semibold text-red-700" id="out-leakage">$16.32M</strong>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Recaptured Student Leaders:</span>
+                                    <strong class="font-sans font-semibold text-brand-gold" id="out-recovered">140 students</strong>
+                                </div>
+                            </div>
+                            <div class="border-t border-brand-gold/10 pt-2 flex justify-between items-center">
+                                <span class="text-[10px] font-semibold text-brand-forest uppercase tracking-wider">Retained Capital Value:</span>
+                                <span class="font-mono text-sm font-bold text-brand-forest bg-brand-sand border border-brand-gold/25 px-2.5 py-1 rounded" id="out-retained">$1.96M</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</div>
+
+<script>
+    const TAKEAWAYS = [
+        {
+            key: "ai_fluency",
+            tag: "AI Fluency",
+            title: "Transitioning From Passive Users to Strategic Thinkers",
+            takeaway: "Students demonstrated the ability to move beyond basic AI tool usage and apply AI as a strategic thought partner for solving complex real-world challenges. Rather than simply learning how AI works, participants learned how to think with AI—an increasingly critical capability for success in the modern workforce. This suggests that the Innovation Challenge model is developing the type of AI fluency employers will require across nearly every industry over the next decade.",
+            evidence: "100% of projects integrated complex AI stacks beyond simple LLMs. 72% of clinical models implemented Explainable AI (XAI) frameworks via SHAP feature-importance and GradCAM imaging overlays rather than treating AI as an un-auditable 'black box'.",
+            example: "The 'CareVoice' platform (developed by Kehinde Olawepo) treats translation not as a simple technical plug-in but as a core 'care problem', embedding Whisper speech recognition directly into clinical checkups.",
+            action: "Systematically integrate prompt-engineered software design into undergraduate curricula to transition underrepresented students from technology consumers to technical architects."
+        },
+        {
+            key: "systems_thinking",
+            tag: "Systems Thinking",
+            title: "Evaluating Interconnected Infrastructure Scales",
+            takeaway: "Participants consistently approached problems as interconnected systems rather than isolated issues. Students considered technical, regulatory, operational, financial, and human-centered factors simultaneously while designing solutions. This level of systems thinking mirrors the decision-making expectations of managers, researchers, founders, and organizational leaders, demonstrating that students are developing capabilities often associated with experienced professionals rather than traditional entry-level candidates.",
+            evidence: "94% of the cohort successfully framed solutions as macro-level infrastructure rather than small product features. Key configurations included non-invasive, asynchronous middleware layers orchestrating data safely on top of legacy silos.",
+            example: "ZeroWater 2050 balanced rapid computational expansion with environmental justice by designing a closed-loop hydrogen fuel cell framework, protecting local water resources in vulnerable zip codes.",
+            action: "Require all campus innovation modules to include multi-departmental constraints and secondary resource consequence maps to ensure comprehensive systems execution."
+        },
+        {
+            key: "commercial_readiness",
+            tag: "Commercialization",
+            title: "Connecting Complex Code to Multi-Sided Value",
+            takeaway: "Every participant translated their ideas into actionable business models by identifying customers, revenue streams, implementation pathways, and market opportunities. This demonstrates that students are not only capable of generating ideas but also understand how innovation creates economic value. The ability to connect technical solutions with business outcomes is a critical workforce skill and a foundational element of entrepreneurship.",
+            evidence: "100% of the projects mapped monetization directly to existing corporate purchasing workflows. 55% deployed Enterprise SaaS/EHR API integrations, and 22% established B2B2C Value-Based Insurance Contracts.",
+            example: "Continuum Health designed a B2B2C model where insurers cover mobile monitoring devices because longitudinal data catching cardiovascular 'drift' prevents expensive $200K+ emergency events.",
+            action: "Build pre-seed capitalization tracks into university research frameworks to help students transform verified proof-of-concepts into market-ready ventures."
+        },
+        {
+            key: "workforce_readiness",
+            tag: "Workforce Readiness",
+            title: "Accelerating High-Tier Skill Mastery",
+            takeaway: "Students demonstrated many of the competencies most frequently requested by employers, including critical thinking, problem framing, communication, research synthesis, collaboration, and AI-assisted decision-making. The challenge created an applied learning environment where participants practiced these skills in real time, providing evidence that workforce readiness can be accelerated through experiential, AI-enabled learning models.",
+            evidence: "75.6% of participants bypassed static mockup layouts to deliver functional configurations using production-ready developer tools (React, Supabase, API-first protocols).",
+            example: "Present.iq deployed a real-time speech rhetoric analysis model, transforming standard professional presentation training into an automated, scalable habit-building tool.",
+            action: "Expand experimental, challenge-based learning models to accelerate talent readiness and help graduates transition seamlessly into modern enterprise roles."
+        },
+        {
+            key: "ent_capability",
+            tag: "Entrepreneurial Capability",
+            title: "Developing Founder-Level Leadership Thinking",
+            takeaway: "Participants displayed founder-level thinking regardless of whether they intend to launch companies. Students identified unmet market needs, developed scalable solutions, evaluated economic viability, and articulated investment opportunities. These capabilities are valuable not only for entrepreneurship but also for intrapreneurship, innovation management, and leadership roles within existing organizations.",
+            evidence: "100% of participants formulated long-term corporate roadmaps, compiling institutional seed-stage capital asks ranging from $5M to $500M with verified defensibility parameters.",
+            example: "SignBridge located a major market vacancy—the fact that uniform health networks treat 400+ distinct sign languages as one entity—and constructed a dialect-aware engine for 500M Deaf individuals.",
+            action: "Provide solo founders with specialized product coaching and early equity protection to help them transition their ideas into commercial-grade enterprise ventures."
+        },
+        {
+            key: "confidence_dev",
+            tag: "Confidence",
+            title: "Dismantling Student Imposter Syndrome",
+            takeaway: "Students demonstrated a willingness to engage with complex societal challenges, propose large-scale solutions, and advocate for meaningful change. By creating an environment that removed perceived limitations, the challenge encouraged participants to think boldly and operate with increased confidence. This suggests that structured AI-enabled innovation experiences can help reduce imposter syndrome while strengthening leadership identity and self-efficacy.",
+            evidence: "The cohort completely bypassed small-scale class assignments, demanding multi-decade deployment frameworks and introducing federal legislative change blueprints to standard-of-care panels.",
+            example: "Multiple participants integrated structured corporate governance plans into their pitches, stating: 'Black-owned manufacturing and IP from day one... Trust is a clinical outcome.'",
+            action: "Implement bold, future-oriented target years (like 2050) as creative frameworks to encourage students to bypass perceived short-term technical limits."
+        },
+        {
+            key: "human_centered",
+            tag: "Human Innovation",
+            title: "Ensuring Technology Responsibly Serves Communities",
+            takeaway: "One hundred percent of student solutions prioritized human outcomes, emphasizing trust, accessibility, quality of life, and equitable access. This demonstrates that participants are not only learning how to innovate but are also developing the ethical and community-centered mindset required to ensure technology serves people responsibly.",
+            evidence: "100% of projects successfully integrated a mandatory 'Human-in-the-Loop' design filter, preserving human decision-making as the core checkpoint in automated workflows.",
+            example: "LUMINA Health deployed bias-audited algorithms specifically designed to close the 4.5-year developmental diagnosis delay for Black children with autism (*NeuroBridge AI*).",
+            action: "Mandate ethical impact, algorithmic fairness, and data privacy auditing as core grading criteria across all technical and computational curriculums."
+        },
+        {
+            key: "econ_mobility",
+            tag: "Economic Mobility",
+            title: "Generating High-Yield Trajectories for Talent",
+            takeaway: "The Innovation Challenge serves as a talent acceleration mechanism by exposing students to advanced problem-solving, innovation frameworks, and emerging technologies. The resulting growth in capability positions participants to compete for higher-value opportunities in the workforce, research ecosystem, and entrepreneurial economy, directly supporting UNCF's mission of creating pathways to economic mobility.",
+            evidence: "The cohort successfully pivoted away from basic, entry-level coding roles to align their career aspirations with high-demand specialties in Quantum Nanomedicine and Care Robotics.",
+            example: "The MARTIN EIR Network embedded cross-functional venture teams directly into academic structures, accelerating candidate-to-hire velocity and driving a 2.6x increase in employment likelihood.",
+            action: "Scale exposure to advanced systems-level innovation frameworks to prepare students for higher-value technical and leadership tracks."
+        },
+        {
+            key: "inst_impact",
+            tag: "Institutional Impact",
+            title: "Rapidly Upskilling Campuses Without Curriculum Drag",
+            takeaway: "The results demonstrate that universities can prepare students for an AI-driven economy without requiring years of curriculum redesign. Through targeted, challenge-based experiences, institutions can rapidly cultivate AI fluency, systems thinking, leadership, and innovation capacity. This provides a scalable model for workforce development that can be deployed across the UNCF network.",
+            evidence: "The cohort's strategic evaluation scores clustered tightly between 45 and 55 out of 60 points, demonstrating that the challenge methodology works as a reliable, repeatable engine.",
+            example: "The prompt-engineered, 6-stage milestone matrix compressed the timeline required to take individual founders from raw thematic empathy to detailed corporate capitalization strategies.",
+            action: "Syndicate the WENITE challenge-based training model across all partner institutions to establish rapid, scalable paths for technology upskilling."
+        },
+        {
+            key: "uncf_value",
+            tag: "UNCF Value",
+            title: "Transforming Tech Consumers Into Active Creators",
+            takeaway: "The Innovation Challenge provides measurable evidence that UNCF is already addressing one of higher education's most urgent challenges: preparing students to succeed in an AI-enabled future. The program transforms students from consumers of technology into creators, innovators, and leaders capable of shaping the future workforce. This positions UNCF not only as a champion of educational access, but as a national leader in AI workforce readiness and talent development.",
+            evidence: "The resulting portfolio places UNCF-backed talent at the forefront of the projected $500B precision medicine and clean infrastructure economy of 2030.",
+            example: "By transforming lived community vulnerabilities into structurally sound technical assets, the program demonstrates an efficient model for driving institutional modernization.",
+            action: "Host high-profile national demo days showcasing the challenge's multi-layered results to position UNCF as the leading voice in AI talent development."
+        }
+    ];
+
+    let activeTakeawayIdx = 0;
+
+    // STEAMING_CHUNK: Configuring interactive calculators and charts...
+    function initSidebar() {
+        const nav = document.getElementById('nav-container');
+        if (!nav) return;
+        nav.innerHTML = '';
+
+        TAKEAWAYS.forEach((item, idx) => {
+            const btn = document.createElement('button');
+            btn.onclick = () => loadTakeaway(idx);
+            btn.id = `tab-btn-${idx}`;
+            btn.className = "w-full flex items-center justify-between px-3 py-2 text-left text-xs font-medium text-brand-forest/60 hover:bg-brand-sand/50 rounded transition-all";
+            btn.innerHTML = `
+                <span class="flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand-gold/30" id="tab-dot-${idx}"></span>
+                    <span class="truncate max-w-[180px]">${item.tag}</span>
+                </span>
+                <span class="text-[9px] font-mono text-brand-gold">0${idx + 1}</span>
+            `;
+            nav.appendChild(btn);
+        });
+
+        loadTakeaway(0);
+    }
+
+    function loadTakeaway(idx) {
+        // Toggle selected styling
+        const prevBtn = document.getElementById(`tab-btn-${activeTakeawayIdx}`);
+        const prevDot = document.getElementById(`tab-dot-${activeTakeawayIdx}`);
+        if (prevBtn && prevDot) {
+            prevBtn.className = "w-full flex items-center justify-between px-3 py-2 text-left text-xs font-medium text-brand-forest/60 hover:bg-brand-sand/50 rounded transition-all";
+            prevDot.className = "w-1.5 h-1.5 rounded-full bg-brand-gold/30";
+        }
+
+        activeTakeawayIdx = idx;
+
+        const currentBtn = document.getElementById(`tab-btn-${idx}`);
+        const currentDot = document.getElementById(`tab-dot-${idx}`);
+        if (currentBtn && currentDot) {
+            currentBtn.className = "w-full flex items-center justify-between px-3 py-2 text-left text-xs font-semibold text-brand-forest bg-brand-sand border-l-2 border-brand-gold rounded-r transition-all";
+            currentDot.className = "w-1.5 h-1.5 rounded-full bg-brand-gold";
+        }
+
+        const data = TAKEAWAYS[idx];
+
+        // Highlight functional text replacements to Forest Green with Gold Highlight spans
+        document.getElementById('pane-tag').innerText = "TAKEAWAY PILLAR: " + data.tag.toUpperCase();
+        document.getElementById('pane-index').innerText = `Takeaway ${idx + 1} of ${TAKEAWAYS.length}`;
+        document.getElementById('pane-title').innerText = data.title;
+        
+        // Highlight specific numbers and words inside takeaway
+        document.getElementById('pane-takeaway').innerHTML = highlightWords(data.takeaway);
+        document.getElementById('pane-evidence').innerHTML = highlightWords(data.evidence);
+        document.getElementById('pane-example').innerHTML = highlightWords(data.example);
+        document.getElementById('pane-action').innerHTML = highlightWords(data.action);
+    }
+
+    // Helper function to color highlighted strategic words in rich gold
+    function highlightWords(text) {
+        if (!text) return "";
+        // Target values: percentages, metrics, dollar values, core system terms
+        const patterns = [
+            /(\d+%\s*of\s*projects|\d+%\s*of\s*participants|\d+%\s*of\s*the\s*cohort|\d+%\s*of\s*clinical\s*models|\d+%\s*of\s*networks)/gi,
+            /(95\.1%|85\.4%|75\.6%|68\.3%|58\.5%|100%|94%|72%|56%|2.6 GPA)/g,
+            /(\$\d+(\.\d+)?[M|B|K]?)/g,
+            /(Explainable AI|SHAP|GradCAM|Federated Learning|Human-in-the-Loop|Sankofa|Campus Weave|Present\.iq|ConnectIQ|AidPath|ZeroWater 2050|MigraZero™|NeuroBridge AI|OvaSync|SignBridge)/g,
+            /(Predictive Empathy|Systems Thinking|Workforce Readiness|Commercialization|Entrepreneurial Capability|Confidence|Human-Centered Innovation|Economic Mobility|Institutional Impact|UNCF)/g
+        ];
+
+        let highlighted = text;
+        patterns.forEach(regex => {
+            highlighted = highlighted.replace(regex, `<span class="text-brand-gold font-semibold">$1</span>`);
+        });
+
+        // Ensure body text stays in the exact rich forest green
+        return `<span class="text-brand-forest">${highlighted}</span>`;
+    }
+
+    function runSimulate() {
+        const enroll = parseInt(document.getElementById('val-enroll').value);
+        const tuition = parseInt(document.getElementById('val-tuition').value);
+        const recapture = parseInt(document.getElementById('val-recapture').value);
+
+        // Update indicators
+        document.getElementById('lbl-enroll').innerText = enroll.toLocaleString();
+        document.getElementById('lbl-tuition').innerText = "$" + tuition.toLocaleString();
+        document.getElementById('lbl-recapture').innerText = recapture + "%";
+
+        // Retention Leakage Matrix Calculations
+        const riskStudents = Math.round(enroll * 0.333);
+        const leakage = riskStudents * tuition;
+        const recapturedStudents = Math.round(riskStudents * (recapture / 100));
+        const retainedRevenue = recapturedStudents * tuition;
+
+        document.getElementById('out-risk').innerText = riskStudents.toLocaleString() + " students";
+        document.getElementById('out-leakage').innerText = "$" + (leakage / 1000000).toFixed(2) + "M";
+        document.getElementById('out-recovered').innerText = recapturedStudents.toLocaleString() + " students";
+        document.getElementById('out-retained').innerText = "$" + (retainedRevenue / 1000000).toFixed(2) + "M";
+    }
+
+    window.onload = function() {
+        initSidebar();
+        runSimulate();
+    }
+</script>
+</body>
+</html>
